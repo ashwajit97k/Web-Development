@@ -13,7 +13,7 @@ This repository serves as my personal learning journal where I practice concepts
 ## 🚀 Learning Roadmap
 
 * ✅ HTML5
-* 🔄 CSS3
+* ✅ CSS3
 * 🔄 JavaScript (ES6+)
 * ⏳ Responsive Web Design
 * ⏳ Git & GitHub
@@ -72,12 +72,12 @@ Web-Development/
 
 ## 📈 Progress
 
-* [x] HTML Basics
-* [x] CSS
-* [ ] JavaScript
-* [ ] Responsive Design
+* [x] HTML5
+* [x] CSS3
+* [ ] JavaScript (ES6+)
+* [ ] Responsive Web Design
 * [ ] Git & GitHub
-* [ ] React
+* [ ] React.js
 * [ ] Backend Development
 * [ ] Full Stack Projects
 
