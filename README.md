@@ -73,7 +73,7 @@ Web-Development/
 ## 📈 Progress
 
 * [x] HTML Basics
-* [ ] CSS
+* [x] CSS
 * [ ] JavaScript
 * [ ] Responsive Design
 * [ ] Git & GitHub
